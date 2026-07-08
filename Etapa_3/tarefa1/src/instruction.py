@@ -30,7 +30,7 @@ class InstructionRegister:
         b_val = int("".join(map(str, bits[19:23])), 2)
         b_map = {
             0: 'mdr', 1: 'pc', 2: 'mbr', 3: 'mbru',
-            4: 'sp', 5: 'lv', 6: 'cpp', 7: 'opc', 8: 'tos'
+            4: 'sp', 5: 'lv', 6: 'cpp', 7: 'tos', 8: 'opc'
         }
         self.signals['b_bus'] = b_map.get(b_val, 'none')
 
