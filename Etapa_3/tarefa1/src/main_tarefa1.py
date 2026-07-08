@@ -19,7 +19,7 @@ def main():
     prog_path = os.path.join(current_dir, 'microinstruções_etapa3_tarefa1.txt')
     reg_path = os.path.join(current_dir, 'registradores_etapa3_tarefa1.txt')
     dados_path = os.path.join(current_dir, 'dados_etapa3_tarefa1.txt')
-    log_path = os.path.join(etapa3_dir, 'saida', 'saída_simulador.txt')
+    log_path = os.path.join(etapa3_dir, 'saida', 'saída_tarefa1.txt')
     
     if not os.path.exists(prog_path) or not os.path.exists(reg_path) or not os.path.exists(dados_path):
         print("[Erro] Certifique-se de que os arquivos de texto estao na pasta correta.")
