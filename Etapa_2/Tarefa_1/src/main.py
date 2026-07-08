@@ -1,12 +1,12 @@
 import sys
 import os
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from src.ula import Ula
-from src.instruction import InstructionRegister
-from src.loader import load_instructions
-from src.logger import Logger
+from ula import Ula
+from instruction import InstructionRegister
+from loader import load_instructions
+from logger import Logger
 
 
 def main():
@@ -14,7 +14,7 @@ def main():
     B = 0x80000000
 
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    prog_path = os.path.join(base_dir, 'data', 'programa_etapa2_tarefa1.txt')
+    prog_path = os.path.join(base_dir, 'programa_etapa2_tarefa1.txt')
     log_path  = os.path.join(base_dir, 'saida', 'saida_simulador.txt')
 
     print(f"Carregando instruções de: {prog_path}")

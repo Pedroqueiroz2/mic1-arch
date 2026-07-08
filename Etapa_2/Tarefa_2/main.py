@@ -15,7 +15,7 @@ except ImportError as e:
     sys.exit(1)
 
 def main():
-    log_path = os.path.join(current_dir, 'saída_etapa2_tarefa2.txt')
+    log_path = os.path.join(current_dir, 'saida', 'saída_etapa2_tarefa2.txt')
     prog_path = os.path.join(current_dir, 'programa_etapa2_tarefa2.txt')
     reg_path = os.path.join(current_dir, 'registradores_etapa2_tarefa2.txt')
     
